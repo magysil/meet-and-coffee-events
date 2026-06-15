@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Meet & Coffee - Charlas de Tecnología</title>
+	<link rel="shortcut icon" type="image/png" href="assets/img/favicon.png">
+	<meta name="author" content="Francisca Medina Concha">
+	<meta name="description" content="Comparte tus conocimientos sobre desarrollo de software y tecnología tomando un buen café.">
+	<meta name="keywords" content="charlas, eventos, simposios, tecnología, co-work, programación, meetup">
+	
+	<!-- Font Awesome para Iconos -->
+	<script src="https://kit.fontawesome.com/b95c51ffdb.js" crossorigin="anonymous"></script>
+	
+	<!-- Bootstrap 5.3.3 CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+	
+	<!-- Estilos Personalizados -->
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+	<!-- Inicio de Navegación -->
+	<nav class="navbar navbar-expand-lg bg-custom-dark fixed-top py-3" data-bs-theme="dark">
+		<div class="container">
+			<a class="navbar-brand" href="#inicio" title="Home de Meet & Coffee">
+				<img src="assets/img/coffee-cup.svg" alt="Logotipo de Meet and Coffee" class="nav_imagen" width="40">
+			</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+				aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item">
+						<a class="nav-link text-white mx-2 fs-5" href="#ubicacion" title="Encuentra nuestra ubicación">Ubicación</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link text-white mx-2 fs-5" href="#proxima-charla" title="Información próxima charla">Próxima Charla</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link text-white mx-2 fs-5" href="#eventos" title="Eventos anteriores">Eventos anteriores</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link text-white mx-2 fs-5" href="#contacto" title="Contáctanos">Contacto</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<!-- Fin de Navegación -->
+
+	<!-- Inicio de Header -->
+	<header class="header-hero d-flex align-items-center text-end" id="inicio">
+		<div class="container py-5">
+			<div class="row">
+				<div class="col-md-9 offset-md-3 col-lg-7 offset-lg-5">
+					<h1 class="fw-bold display-3">Descubre lo último en tecnología bebiendo café</h1>
+					<p class="subtitulo mt-3 mb-0">Charlas, eventos y simposios sobre tecnología</p>
+				</div>
+			</div>
+		</div>
+	</header>
+	<!-- Fin de Header -->
+
+	<main>
+		<!-- Inicio Ubicación -->
+		<section class="ubicacion py-5 my-5" id="ubicacion">
+			<div class="container">
+				<div class="row align-items-center g-5">
+					<div class="col-md-6 text-center">
+						<img src="assets/img/we-work.jpg" alt="WeWork baker location" class="ubicacion_img img-fluid">
+					</div>
+					<div class="col-md-6 text-center text-md-start">
+						<h2 class="ubicación_titulo fw-bold display-5 mb-3">¿Dónde nos juntamos?</h2>
+						<p class="ubicacion_info fs-4 text-muted">Todos los martes y viernes, de 19:00 a 22:00 en We Work, Calle Baker 133, Providencia, Santiago.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Fin Ubicación -->
+
+		<!-- Inicio Seccion Charla -->
+		<section class="seccionCharla bg-custom-rust text-white py-5" id="proxima-charla">
+			<div class="container py-4">
+				<div class="row align-items-center g-5">
+					<div class="col-md-6 text-center order-md-2">
+						<img src="assets/img/speaker.jpg" alt="Speaker de la próxima charla" class="speaker-img img-fluid">
+					</div>
+					<div class="col-md-6 text-center text-md-start order-md-1">
+						<h2 class="fw-bold display-5 mb-2">Próxima charla</h2>
+						<h3 class="fw-bold fs-2 text-warning mb-3">Big Data para Noobs</h3>
+						<h4 class="fw-normal fs-3">Rafaela Valdés</h4>
+						<span class="d-block text-white-50 fs-5 mb-4">Data Scientist, PhD Theoretical Physics, Carnegie Mellon University</span>
+						<p class="fs-5 mb-4">En esta charla revisaremos las técnicas y tecnologías que hacen que sea económico hacer frente a los datos de una escala extrema.</p>
+						<button type="button" class="btn btn-outline-light btn-lg px-4 py-2 mt-2" data-bs-toggle="modal" data-bs-target="#registerModal">Inscribirse ahora</button>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Fin Seccion Charla -->
+
+		<!-- Inicio Seccion Eventos Anteriores  -->
+		<section class="seccionEventos py-5 my-5" id="eventos">
+			<div class="container">
+				<h2 class="fw-bold display-5 text-center mb-5">Eventos anteriores</h2>
+				<div class="row g-4">
+					
+					<!-- Evento 1 -->
+					<div class="col-md-4">
+						<div class="card h-100 evento-card border-0">
+							<a href="evento01.html" title="Simposio Vegan DB">
+								<img src="assets/img/simposio-vegan.jpg" class="card-img-top" alt="Simposio Vegan DB">
+							</a>
+							<div class="card-body text-center py-4">
+								<h3 class="card-title fw-bold h4 mb-0">
+									<a href="evento01.html" class="text-decoration-none text-dark hover-warning">Simposio Vegan DB</a>
+								</h3>
+							</div>
+						</div>
+					</div>
+
+					<!-- Evento 2 -->
+					<div class="col-md-4">
+						<div class="card h-100 evento-card border-0">
+							<img src="assets/img/machine-learning.jpg" class="card-img-top" alt="Machine Learning 101">
+							<div class="card-body text-center py-4">
+								<h3 class="card-title fw-bold h4 mb-0 text-dark">Machine Learning 101</h3>
+							</div>
+						</div>
+					</div>
+
+					<!-- Evento 3 -->
+					<div class="col-md-4">
+						<div class="card h-100 evento-card border-0">
+							<img src="assets/img/scrum-sin-scream.jpg" class="card-img-top" alt="Scrum sin Scream">
+							<div class="card-body text-center py-4">
+								<h3 class="card-title fw-bold h4 mb-0 text-dark">Scrum sin scream</h3>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</section>
+		<!-- Fin Seccion Eventos Anteriores  -->
+	</main>
+
+	<!-- Inicio footer -->
+	<footer class="footer bg-custom-dark text-white py-5 text-center" id="contacto">
+		<div class="container">
+			<nav class="mb-4">
+				<a href="https://github.com" target="_blank" title="Visitar nuestro perfil en GitHub" class="footer-social-link">
+					<i class="fa-brands fa-github-square fa-4x"></i>
+				</a>
+				<a href="https://twitter.com" target="_blank" title="Seguirnos en Twitter" class="footer-social-link">
+					<i class="fa-brands fa-twitter-square fa-4x"></i>
+				</a>
+				<a href="https://www.linkedin.com" target="_blank" title="Conéctate con nosotros en LinkedIn" class="footer-social-link">
+					<i class="fa-brands fa-linkedin fa-4x"></i>
+				</a>
+			</nav>
+			<p class="mb-0 text-white-50">Meet & Coffee 2026. Todos los derechos reservados.</p>
+		</div>
+	</footer>
+	<!-- Fin footer -->
+
+	<!-- Modal de Registro de Charla -->
+	<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered">
+			<div class="modal-content text-dark">
+				<div class="modal-header border-0 pb-0">
+					<h5 class="modal-title fw-bold fs-4" id="registerModalLabel">
+						<i class="fa-solid fa-mug-hot text-danger me-2"></i> Inscribirse en Charla
+					</h5>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+				</div>
+				<div class="modal-body text-start py-3" id="modalRegisterContent">
+					<p class="mb-3 text-muted">Ingresa tus datos para asegurar tu cupo en la próxima charla <strong>"Big Data para Noobs"</strong>.</p>
+					<form class="needs-validation" novalidate id="registerForm">
+						<div class="mb-3">
+							<label for="regName" class="form-label fw-bold">Nombre Completo</label>
+							<input type="text" class="form-control" id="regName" placeholder="Tu nombre" required>
+							<div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+						</div>
+						<div class="mb-3">
+							<label for="regEmail" class="form-label fw-bold">Correo Electrónico</label>
+							<input type="email" class="form-control" id="regEmail" placeholder="correo@ejemplo.com" required>
+							<div class="invalid-feedback">Por favor, ingresa un correo electrónico válido.</div>
+						</div>
+						<div class="text-end pt-2">
+							<button type="button" class="btn btn-secondary me-2" data-bs-dismiss="modal">Cancelar</button>
+							<button type="submit" class="btn btn-danger px-4">Confirmar Registro</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Bootstrap 5.3.3 Bundle JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+		crossorigin="anonymous"></script>
+		
+	<!-- Lógica de Interactividad Personalizada -->
+	<script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+:root {
+  --dark-brand: #000f08;
+  --rust-brand: #a4452c;
+  --text-dark: #212529;
+  --font-base: "Open Sans", sans-serif;
+}
+
+/* Base Styles */
+body {
+  font-family: var(--font-base);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px; /* Offset for fixed navbar */
+}
+
+/* Custom Colors utility classes */
+.bg-custom-dark {
+  background-color: var(--dark-brand) !important;
+}
+
+.bg-custom-rust {
+  background-color: var(--rust-brand) !important;
+}
+
+/* Custom Navbar links active indicator */
+.navbar-nav .nav-link {
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 80%;
+}
+
+/* Responsive Hero Section */
+.header-hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(../img/bg-hero.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 450px;
+  color: #ffffff;
+}
+
+.header-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.header-hero .subtitulo {
+  font-size: 1.8rem;
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .header-hero {
+    height: 350px;
+    text-align: center !important;
+  }
+  .header-hero h1 {
+    font-size: 2.2rem;
+  }
+  .header-hero .subtitulo {
+    font-size: 1.3rem;
+  }
+}
+
+/* Ubicación Section */
+.ubicacion_img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Próxima Charla Section */
+.speaker-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Eventos Anteriores Section */
+.evento-card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.evento-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.evento-card img {
+  height: 16rem;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
+.evento-card:hover img {
+  transform: scale(1.03);
+}
+
+/* Simposio Page content */
+.simposio-img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer elements */
+.footer-social-link {
+  color: #ffffff;
+  margin: 0 0.8rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+}
+
+.footer-social-link:hover {
+  color: var(--rust-brand) !important;
+  transform: scale(1.1);
+}
